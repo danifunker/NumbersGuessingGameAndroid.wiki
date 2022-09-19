@@ -1,4 +1,4 @@
-#Numbers Guessing Game for Android Privacy Policy
+# Numbers Guessing Game for Android Privacy Policy
 
 ## Collection of Personal Information
 
