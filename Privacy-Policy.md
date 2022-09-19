@@ -15,3 +15,5 @@ We will not disclose your information to any third party except if you expressly
 ## Contacting Us
 
 If you have any questions regarding this privacy policy, you can email me at dani@funkervogt.com
+
+This privacy policy was last updated September 19, 2022
